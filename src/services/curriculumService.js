@@ -1,3 +1,6 @@
+const fs = require('fs');
+const path = require('path');
+
 // Datos iniciales del currículo. Aquí se guarda la información que luego podrá consultarse o editarse.
 const defaultData = {
   perfil: {
@@ -22,9 +25,30 @@ const defaultData = {
   ]
 };
 
+const dataFilePath = path.join(__dirname, '..', 'data', 'curriculum-data.json');
+
+function loadDataFromDisk() {
+  if (!fs.existsSync(dataFilePath)) {
+    return structuredClone(defaultData);
+  }
+
+  try {
+    const rawContent = fs.readFileSync(dataFilePath, 'utf8');
+    const parsedData = JSON.parse(rawContent);
+    return parsedData && typeof parsedData === 'object' ? parsedData : structuredClone(defaultData);
+  } catch (error) {
+    return structuredClone(defaultData);
+  }
+}
+
+function persistDataToDisk() {
+  fs.mkdirSync(path.dirname(dataFilePath), { recursive: true });
+  fs.writeFileSync(dataFilePath, JSON.stringify(state.data, null, 2));
+}
+
 // state guarda el estado en memoria del proyecto durante la ejecución.
 const state = {
-  data: structuredClone(defaultData)
+  data: loadDataFromDisk()
 };
 
 // Error personalizado para devolver códigos HTTP claros cuando algo falla.
@@ -62,6 +86,7 @@ function getProfile() {
 // Actualiza el perfil combinando los datos existentes con los nuevos.
 function updateProfile(payload) {
   state.data.perfil = { ...state.data.perfil, ...payload };
+  persistDataToDisk();
   return { item: state.data.perfil, message: 'Perfil updated' };
 }
 
@@ -86,6 +111,7 @@ function createModuleItem(moduleName, payload) {
   const nextId = Math.max(...items.map((entry) => entry.id), 0) + 1;
   const item = { id: nextId, ...payload };
   items.push(item);
+  persistDataToDisk();
   return { item, message: 'Item created' };
 }
 
@@ -98,6 +124,7 @@ function updateModuleItem(moduleName, itemId, payload) {
   }
 
   items[index] = { ...items[index], ...payload, id: itemId };
+  persistDataToDisk();
   return { item: items[index], message: 'Item updated' };
 }
 
@@ -110,6 +137,7 @@ function deleteModuleItem(moduleName, itemId) {
   }
 
   const [removed] = items.splice(index, 1);
+  persistDataToDisk();
   return { item: removed, message: 'Item deleted' };
 }
 

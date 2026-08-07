@@ -105,6 +105,35 @@
         font-size: 0.9em;
     }
 
+    .status-message {
+        text-align: center;
+        margin-top: 12px;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 0.95em;
+        font-weight: 600;
+    }
+
+    .status-message.info {
+        background: #eaf2ff;
+        color: #2b5cb8;
+    }
+
+    .status-message.success {
+        background: #eaf7ed;
+        color: #2e7d32;
+    }
+
+    .status-message.error {
+        background: #fdecea;
+        color: #c62828;
+    }
+
+    .login-form button:disabled {
+        opacity: 0.75;
+        cursor: wait;
+    }
+
     /* ============================================
        ESTILOS DEL DASHBOARD / CURRICULUM
     ============================================ */

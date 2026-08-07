@@ -1,0 +1,67 @@
+{
+  "perfil": {
+    "nombre": "Luis Carlos Rodríguez",
+    "ubicacion": "Bogotá, Colombia",
+    "email": "luoffice@protonmail.com",
+    "linkedin": "https://www.linkedin.com/in/lucaro-1111-/",
+    "habilidades": "Servicios Profesionales | Experiencia del Cliente | Back Office | Análisis de Datos | Desarrollo Software | IA Prompting | Metodologías Ágiles | Power BI - Excel"
+  },
+  "educacion": [
+    {
+      "id": 1,
+      "institucion": "SENA",
+      "titulo": "Tecnólogo en Análisis & Desarrollo Software",
+      "años": "2025 - 2027"
+    },
+    {
+      "id": 2,
+      "institucion": "Universidad de San Buenaventura",
+      "titulo": "Diplomado en Análisis de Datos",
+      "años": "2023"
+    },
+    {
+      "id": 3,
+      "institucion": "SENA",
+      "titulo": "Técnico Bilingüe en BPO",
+      "años": "2019 - 2021"
+    }
+  ],
+  "experiencia": [
+    {
+      "id": 1,
+      "empresa": "NERDTEAM",
+      "cargo": "Tax Operations Specialist",
+      "descripcion": "Gestión de incorporación de clientes, formularios fiscales (1065, 1120/5472), informes anuales y soporte técnico sobre IRS."
+    },
+    {
+      "id": 2,
+      "empresa": "CLARO INSURANCE",
+      "cargo": "Contract Specialist",
+      "descripcion": "Gestión de contratos en Salesforce, comunicación con aseguradoras y proyectos internos en Click-Up."
+    },
+    {
+      "id": 3,
+      "empresa": "ITERUM CONNECTIONS",
+      "cargo": "Bilingual Back-Office",
+      "descripcion": "Atención a clientes de Perry Ellis International, gestión de pedidos y uso de Shopify y Kustomer CRM."
+    },
+    {
+      "id": 4,
+      "empresa": "ATENTO",
+      "cargo": "Bilingual Back-Office",
+      "descripcion": "Soporte en Meta Business Suite y escalamiento de casos a soporte especializado."
+    },
+    {
+      "id": 5,
+      "empresa": "SONDA",
+      "cargo": "Help-Desk Analyst",
+      "descripcion": "Resolución de incidencias para Walmart Company usando Service Now y Jira."
+    },
+    {
+      "id": 6,
+      "empresa": "MOZZART BET",
+      "cargo": "Soporte Mesa Ayuda",
+      "descripcion": "Atención al cliente, supervisión de la web y gestión de tickets en Jira."
+    }
+  ]
+}
