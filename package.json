@@ -1,0 +1,24 @@
+{
+  "name": "curriculum-web-node-crud",
+  "version": "1.0.0",
+  "description": "Node.js CRUD framework for the CURRICULUM_WEB project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "keywords": [
+    "curriculum",
+    "crud",
+    "express",
+    "node"
+  ],
+  "license": "MIT"
+}

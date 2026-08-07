@@ -129,7 +129,7 @@ Switched to a new branch 'prueba-rollback'
 
 ```powershell
 # Crear o editar un archivo
-Add-Content "README.md" "# Curriculum_Web
+Add-Content "read.md" "# Curriculum_Web
 
 Proyecto de currículum web responsivo.
 
@@ -138,7 +138,7 @@ Este proyecto es un sitio web de currículum con HTML, CSS y JavaScript.
 "
 
 # Agregar el cambio
-git add README.md
+git add read.md
 
 # Hacer commit
 git commit -m "Cambio de prueba en rama prueba-rollback"
@@ -222,7 +222,7 @@ Si elegiste HTTPS en GitHub:
 
 ```powershell
 # Reemplazar USUARIO con tu nombre de usuario de GitHub
-git remote add origin https://github.com/USUARIO/Curriculum_Web.git
+git remote add origin https://github.com/Lucaro89/Curriculum_Web.git
 
 # Verificar remoto agregado
 git remote -v
